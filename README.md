@@ -1,1 +1,1 @@
-# FoodieFinder
+# FoodHunt
